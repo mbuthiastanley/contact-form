@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* ── Form Container ── */
+  .form-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px 48px;
+    width: 480px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* ── Heading ── */
+  .form-container h2 {
+    margin-bottom: 28px;
+    font-size: 1.6rem;
+    color: #1a202c;
+    text-align: center;
+  }
+  
+  /* ── Labels ── */
+  label {
+    display: block;
+    margin: 0 0 6px 2px;
+    color: #4a5568;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  
+  /* ── Inputs & Textarea ── */
+  input,
+  textarea {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 20px;
+    border: 1.5px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #2d3748;
+    background-color: #f7fafc;
+    transition: border-color 0.2s;
+    outline: none;
+  }
+  
+  input:focus,
+  textarea:focus {
+    border-color: #4299e1;
+    background-color: #fff;
+  }
+  
+  textarea {
+    height: 130px;
+    resize: vertical;
+  }
+  
+  /* ── Button ── */
+  button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3182ce;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: #2b6cb0;
+  }
